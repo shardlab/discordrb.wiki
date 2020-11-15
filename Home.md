@@ -1,1 +1,3 @@
-Welcome to the discordrb wiki!
+Welcome to the discordrb wiki! This wiki contains tutorials on how to do various things. If you're just getting started, start with the [[Basic bot creation]] tutorial and then go on to [[Events]] and [[Commands]]. Afterwards, you can try looking at [[Voice sending]] and [[Containers]].
+
+If you're stuck anywhere, look at the [RubyDoc documentation](http://www.rubydoc.info/gems/discordrb/) or ask in the [discordrb Discord channel](https://discord.gg/cyK3Hjm).
