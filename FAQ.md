@@ -31,4 +31,4 @@ Your ffi setup is screwed up, first run `gem uninstall ffi` (uninstall all versi
 
 **If you're having trouble getting voice playback to work**:
 
-Look here: https://github.com/discordrb/discordrb/wiki/Voice-sending#troubleshooting
+Look here: https://github.com/shardlab/discordrb/wiki/Voice-sending#troubleshooting

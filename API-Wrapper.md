@@ -77,7 +77,7 @@ expect to receive back from the API, and what each argument does.
 
 ## What if I only need to send messages, and nothing else?
 
-[Use Webhooks.](https://github.com/discordrb/discordrb#webhooks-client)
+[Use Webhooks.](https://github.com/shardlab/discordrb#webhooks-client)
 
 ## Can't I just use a `Bot` without connecting?
 
