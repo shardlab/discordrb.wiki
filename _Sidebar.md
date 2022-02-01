@@ -9,7 +9,7 @@
   - [Installing libopus](https://github.com/shardlab/discordrb/wiki/Installing-libopus)
   - [Installing libsodium](https://github.com/shardlab/discordrb/wiki/Installing-libsodium)
 - [API wrapper](https://github.com/shardlab/discordrb/wiki/API-Wrapper)
-- [Examples](https://github.com/shardlab/discordrb/tree/master/examples)
+- [Examples](https://github.com/shardlab/discordrb/tree/main/examples)
 
 # References
 - [How do I..?](https://github.com/shardlab/discordrb/wiki/How-do-I-...%3F)
