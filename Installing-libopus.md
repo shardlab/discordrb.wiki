@@ -7,8 +7,8 @@ You should be able to simply use the libopus binaries provided by your distro's 
 
 ## Windows
 
-Download the prebuilt binaries hosted [here](https://dsharpplus.github.io/natives/index.html) by [Emzi0767](https://github.com/Emzi0767).
-In the downloaded zip file you should find a file called `libopus.dll`. Copy that to any folder within the Ruby `$LOAD_PATH` or `C:\Windows\System32` and rename it to `opus.dll`.
+Download the prebuilt binaries hosted [here](https://github.com/DSharpPlus/DSharpPlus/raw/master/docs/natives/vnext_natives_win32_x64.zip) by [Emzi0767](https://github.com/Emzi0767).
+In the downloaded zip file you should find a file called `libopus.dll`. Copy that to any folder within the Ruby `$LOAD_PATH` or `C:\Windows\System32` and rename it to `opus.dll`. If the download link does not work, the binaries can also be found [here](https://github.com/DSharpPlus/DSharpPlus-VoiceNext-Natives).
 
 You can add a folder to your `$LOAD_PATH` either at runtime or via the `-I` command line flag (`ruby -I ./my_dlls bot.rb`).
 
